@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>For You ❤️</title>
+
+<style>
+
+body{
+margin:0;
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+font-family:Arial;
+background:linear-gradient(270deg,#ff758c,#ff7eb3,#ff758c);
+background-size:400% 400%;
+animation:bg 8s infinite alternate;
+overflow:hidden;
+}
+
+@keyframes bg{
+0%{background-position:0%}
+100%{background-position:100%}
+}
+
+.card{
+background:white;
+padding:40px;
+border-radius:20px;
+text-align:center;
+box-shadow:0 15px 40px rgba(0,0,0,0.3);
+}
+
+button{
+padding:12px 25px;
+border:none;
+border-radius:10px;
+background:#ff4d6d;
+color:white;
+font-size:18px;
+cursor:pointer;
+}
+
+.heart{
+position:absolute;
+color:red;
+animation:float 6s linear infinite;
+}
+
+@keyframes float{
+0%{transform:translateY(100vh)}
+100%{transform:translateY(-10vh)}
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="card">
+
+<h1>Hey Raghzuuu❤️</h1>
+<p>I made something for you</p>
+<p>Please open it samzuu lovess youu🥺</p>
+
+<a href="surprise.html">
+<button>Open</button>
+</a>
+
+</div>
+
+<script>
+
+for(let i=0;i<25;i++){
+
+let heart=document.createElement("div");
+heart.innerHTML="❤️";
+heart.className="heart";
+heart.style.left=Math.random()*100+"%";
+heart.style.fontSize="20px";
+heart.style.animationDuration=(Math.random()*3+3)+"s";
+
+document.body.appendChild(heart);
+
+}
+
+</script>
+
+</body>
+</html>

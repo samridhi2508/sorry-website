@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<title>Forgive Me ❤️</title>
+
+<style>
+
+body{
+text-align:center;
+font-family:Arial;
+background:#ffccd5;
+padding-top:120px;
+}
+
+button{
+padding:12px 25px;
+border:none;
+border-radius:10px;
+font-size:16px;
+margin:10px;
+cursor:pointer;
+}
+
+.yes{
+background:#ff4d6d;
+color:white;
+}
+
+.no{
+background:#ddd;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<h1>Will You Forgive Me? 🥺</h1>
+
+<button class="yes" onclick="love()">Yes ❤️</button>
+<button class="no" onmouseover="run()">Still Angry</button>
+
+<p id="msg"></p>
+
+<script>
+
+function love(){
+
+document.getElementById("msg").innerHTML="Yay! I knew you would ❤️";
+
+for(let i=0;i<60;i++){
+
+let heart=document.createElement("div");
+
+heart.innerHTML="❤️";
+
+heart.style.position="fixed";
+heart.style.left=Math.random()*100+"%";
+heart.style.top="-20px";
+heart.style.fontSize="20px";
+heart.style.animation="fall 3s linear";
+
+document.body.appendChild(heart);
+
+setTimeout(()=>heart.remove(),3000);
+
+}
+
+}
+
+function run(){
+
+let btn=document.querySelector(".no");
+
+btn.style.position="absolute";
+btn.style.left=Math.random()*80+"%";
+btn.style.top=Math.random()*80+"%";
+
+}
+
+</script>
+
+<style>
+
+@keyframes fall{
+to{transform:translateY(100vh);}
+}
+
+</style>
+
+</body>
+</html>

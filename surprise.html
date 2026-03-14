@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<title>Tap the Heart ❤️</title>
+
+<style>
+
+body{
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+flex-direction:column;
+font-family:Arial;
+background:#ffe0e9;
+}
+
+#heart{
+font-size:100px;
+cursor:pointer;
+transition:0.3s;
+}
+
+#heart:hover{
+transform:scale(1.2);
+}
+
+button{
+margin-top:30px;
+padding:12px 25px;
+border:none;
+background:#ff4d6d;
+color:white;
+border-radius:10px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<h1>Tap the Heart ❤️</h1>
+
+<div id="heart">❤️</div>
+
+<p id="msg"></p>
+
+<a href="letter.html">
+<button>Next</button>
+</a>
+
+<script>
+
+document.getElementById("heart").onclick=function(){
+
+document.getElementById("msg").innerHTML="You mean a lot to me 🥺";
+
+}
+
+</script>
+
+</body>
+</html>

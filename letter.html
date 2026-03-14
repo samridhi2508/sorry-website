@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<title>I'm Sorry</title>
+
+<style>
+
+body{
+background:#ffd6e0;
+font-family:Arial;
+display:flex;
+justify-content:center;
+align-items:center;
+height:100vh;
+}
+
+.box{
+background:white;
+padding:40px;
+width:420px;
+border-radius:20px;
+box-shadow:0 10px 30px rgba(0,0,0,0.2);
+text-align:center;
+}
+
+button{
+margin-top:20px;
+padding:12px 25px;
+border:none;
+background:#ff4d6d;
+color:white;
+border-radius:10px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="box">
+
+<h1>I'm Sorry 😔</h1>
+
+<p id="text"></p>
+
+<a href="forgive.html">
+<button>Next</button>
+</a>
+
+</div>
+
+<script>
+
+let message="I know you're upset with me and I'm really sorry. You are very important to me and I never want to hurt you. Please forgive me.";
+
+let i=0;
+
+function typing(){
+
+if(i<message.length){
+
+document.getElementById("text").innerHTML+=message.charAt(i);
+
+i++;
+
+setTimeout(typing,40);
+
+}
+
+}
+
+typing();
+
+</script>
+
+</body>
+</html>
